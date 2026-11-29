@@ -7,8 +7,10 @@
 
 ![Version](https://img.shields.io/badge/version-1.0-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-ARM%20%7C%20RISC--V-green.svg)
-![License](https://img.shields.io/badge/license-GPLv2-orange.svg)
+![License](https://img.shields.io/badge/license-GPLv3-orange.svg)
 ![Status](https://img.shields.io/badge/status-Production%20Ready-brightgreen.svg)
+
+**[Buy PIXPAPER-426-M at open-ep.org](https://www.open-ep.org/shop.html?ref=gh-426m#pix-426-m)**
 
 </div>
 
@@ -16,7 +18,7 @@
 
 ## 🎯 Product Overview
 
-**Open-EP** introduces **PIXPAPER-426-M** - A professional-grade 4.26 inch gray-scale Electronic Paper Display module developed in collaboration with **Triangle Alien Studio**. This prototype showcases exceptional craftsmanship and superior hardware quality, featuring an SPI interface fully compatible with worldwide embedded devices.
+**Open-EP** introduces **PIXPAPER-426-M** - A professional-grade 4.26 inch gray-scale Electronic Paper Display module developed in collaboration with **Triangle Alien Studio**. The module showcases exceptional craftsmanship and superior hardware quality, featuring an SPI interface fully compatible with worldwide embedded devices.
 
 <table>
 <tr>
@@ -221,7 +223,7 @@ Kernel-space reliability with proper error handling
 | **IMX93** | FRDM-IMX93 | ARM64 | ✅ Ready,[📄 Guide](https://github.com/open-ep/PIXPAPER-426-M/blob/main/linux-kernel-drm/DRM-FRDM-IMX93_PIXPAPAER-426-M.md) | Vendor Kernel 6.12↑ |
 | **RK3588** | CUBE-RK3588 | ARM64 | 📝 Planned | TBD |
 
-> **Note:** DRM drivers are currently under active development. Contact us for early access programs.
+> **Note:** Platforms marked Planned are under development. Write to support@open-ep.org if you need one sooner.
 
 
 ---
@@ -239,7 +241,7 @@ Specialized implementations for unique requirements and cutting-edge application
 <td width="50%">
 
 #### 🤖 Computer Vision
-- [Local/Remote Real-Time Text Output System]()
+- [Local/Remote Real-Time Text Output System](linux-kernel-drm/epaper_text_sender_guide.md)
 
 </td>
 <td width="50%">
@@ -290,15 +292,13 @@ Have a unique application in mind? We'd love to collaborate!
 ### Stay Connected
 
 [![GitHub Issues](https://img.shields.io/badge/Issues-Report%20Bug-red.svg)](https://github.com/open-ep/PIXPAPER-426-M/issues)
-[![GitHub Discussions](https://img.shields.io/badge/Discussions-Join%20Community-blue.svg)](https://github.com/open-ep/PIXPAPER-426-M/discussions)
-[![Documentation](https://img.shields.io/badge/Docs-Wiki-green.svg)](https://github.com/open-ep/PIXPAPER-426-M/wiki)
 
 </div>
 
 ### 📬 Get Help
 
-- **Technical Issues:** [Open an Issue](https://github.com/open-ep/PIXPAPER-426-M/issues)
-- **Feature Requests:** [Start a Discussion](https://github.com/open-ep/PIXPAPER-426-M/discussions)
+- **Bugs and Feature Requests:** [Open an Issue](https://github.com/open-ep/PIXPAPER-426-M/issues)
+- **Buy:** [open-ep.org shop](https://www.open-ep.org/shop.html?ref=gh-426m#pix-426-m)
 - **Commercial Inquiries:** support@open-ep.org
 
 ---
@@ -311,6 +311,6 @@ Have a unique application in mind? We'd love to collaborate!
 
 Made with ❤️ for the Embedded Community
 
-**[Documentation](https://github.com/open-ep/PIXPAPER-426-M/wiki)** • **[Examples](https://github.com/open-ep/PIXPAPER-426-M/tree/main/examples)** • **[Changelog](https://github.com/open-ep/PIXPAPER-426-M/blob/main/CHANGELOG.md)**
+**[Buy](https://www.open-ep.org/shop.html?ref=gh-426m#pix-426-m)** • **[Examples](https://github.com/open-ep/linux-user-space-examples/tree/master/4.26)**
 
 </div>
