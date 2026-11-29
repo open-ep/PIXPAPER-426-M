@@ -140,7 +140,7 @@ def svg_board(title, headers):
 if __name__ == "__main__":
     import sys
     here = Path(__file__).parent
-    only = sys.argv[1:] or ['d3g', 'frdm-imx93', 'kakip-cm33']   # boards used by this repo's guides
+    only = sys.argv[1:] or ['d3g', 'frdm-imx93', 'kakip', 'kakip-cm33']   # boards used by this repo's guides
     for key, (title, headers) in BOARDS.items():
         if only and key not in only:
             continue

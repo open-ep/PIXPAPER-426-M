@@ -126,6 +126,7 @@ User-space drivers provide direct application control without kernel modificatio
 |:------------|:-----------|:--------------|:------:|
 | **NXP** | FRDM-IMX93 (IMX93) | [📄 Guide](https://github.com/open-ep/PIXPAPER-426-M/blob/main/FRDM-IMX93_PIXPAPER-426-M.md) | ✅ |
 | **Telechips** | TOPST D3-G (Dolphin 3M) | [📄 Guide](https://github.com/open-ep/PIXPAPER-426-M/blob/main/D3-G_PIXPAPER-426-M.md) | ✅ |
+| **Renesas** | Kakip (RZ/V2H) | [📄 Guide](https://github.com/open-ep/PIXPAPER-426-M/blob/main/KAKIP_PIXPAPER-426-M.md) | ✅ |
 
 -----------------
 ### 🔧 MCU / RTOS Platforms
