@@ -124,8 +124,8 @@ User-space drivers provide direct application control without kernel modificatio
 
 | Manufacturer | Board / SoC | Porting Guide | Status |
 |:------------|:-----------|:--------------|:------:|
-| **NXP** | FRDM-IMX93 (IMX93) | [📄 Guide](https://github.com/open-ep/PIXPAPER-426-M/blob/main/FRDM-IMX93_PIXPAPAER-426-M.md) | ✅ |
-| **Telechips** | TOPST D3-G (Dolphin 3M) | [📄 Guide](https://github.com/open-ep/PIXPAPER-426-M/blob/main/D3-G_PIXPAPAER-426-M.md) | ✅ |
+| **NXP** | FRDM-IMX93 (IMX93) | [📄 Guide](https://github.com/open-ep/PIXPAPER-426-M/blob/main/FRDM-IMX93_PIXPAPER-426-M.md) | ✅ |
+| **Telechips** | TOPST D3-G (Dolphin 3M) | [📄 Guide](https://github.com/open-ep/PIXPAPER-426-M/blob/main/D3-G_PIXPAPER-426-M.md) | ✅ |
 
 -----------------
 ### 🔧 MCU / RTOS Platforms
@@ -177,7 +177,7 @@ User-space drivers provide direct application control without kernel modificatio
 
 | Manufacturer | Board / Core | Runtime | Porting Guide | Status |
 |:------------|:------------|:--------|:--------------|:------:|
-| **Renesas** | Kakip (RZ/V2H, Cortex-M33) | Zephyr + LVGL | [📄 Guide](https://github.com/open-ep/PIXPAPER-426-M/blob/main/ZEPHYR-KAKIP-CM33_PIXPAPAER-426-M.md) · [💻 Samples](https://github.com/open-ep/zephyr-user-space-examples/tree/main/boards/kakip/samples/pixpaper_426m) | ✅ |
+| **Renesas** | Kakip (RZ/V2H, Cortex-M33) | Zephyr + LVGL | [📄 Guide](https://github.com/open-ep/PIXPAPER-426-M/blob/main/ZEPHYR-KAKIP-CM33_PIXPAPER-426-M.md) · [💻 Samples](https://github.com/open-ep/zephyr-user-space-examples/tree/main/boards/kakip/samples/pixpaper_426m) | ✅ |
 | **Raspberry Pi** | Raspberry Pi Pico (M0+) | — | Coming soon | ⏳ |
 | **NXP** | FRDM-IMX93 (M33 Core) | — | Coming soon | ⏳ |
 | **ST** | STM32 | — | Coming soon | ⏳ |
@@ -220,7 +220,7 @@ Kernel-space reliability with proper error handling
 | Platform | Board | Architecture | DRM Driver Status | Kernel type |
 |:---------|:------------|:------------|:-----------------|:----------------|
 | **IMX95** | LEC-IMX95 | ARM64 | 📝 Planned | Vendor Kernel 6.12↑ |
-| **IMX93** | FRDM-IMX93 | ARM64 | ✅ Ready,[📄 Guide](https://github.com/open-ep/PIXPAPER-426-M/blob/main/linux-kernel-drm/DRM-FRDM-IMX93_PIXPAPAER-426-M.md) | Vendor Kernel 6.12↑ |
+| **IMX93** | FRDM-IMX93 | ARM64 | ✅ Ready,[📄 Guide](https://github.com/open-ep/PIXPAPER-426-M/blob/main/linux-kernel-drm/DRM-FRDM-IMX93_PIXPAPER-426-M.md) | Vendor Kernel 6.12↑ |
 | **RK3588** | CUBE-RK3588 | ARM64 | 📝 Planned | TBD |
 
 > **Note:** Platforms marked Planned are under development. Write to support@open-ep.org if you need one sooner.

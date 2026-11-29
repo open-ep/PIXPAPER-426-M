@@ -10,7 +10,7 @@ The panel becomes a normal Linux display (`/dev/dri/cardN`, `/dev/fbN`). Any DRM
 | Kernel | NXP vendor kernel `lf-6.12.y`, device tree `imx93-11x11-frdm.dts` |
 | Driver | 3 patches in [`frdm-imx93-kernel-6.12/`](frdm-imx93-kernel-6.12/) → `CONFIG_TINYDRM_PIXPAPER426M` |
 
-> Only need to show a picture? The [user-space guide](../FRDM-IMX93_PIXPAPAER-426-M.md) needs no kernel rebuild.
+> Only need to show a picture? The [user-space guide](../FRDM-IMX93_PIXPAPER-426-M.md) needs no kernel rebuild.
 > This guide replaces the board's `spidev` on LPSPI3, so the user-space demo stops working afterwards.
 
 ## 1. Wiring

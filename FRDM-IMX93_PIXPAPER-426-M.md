@@ -9,7 +9,7 @@
 | Interface | `/dev/spidev0.0` + 3 GPIOs on `gpiochip0` |
 | Demo source | [pixpaper-426-m-test-frdm-imx93.c](https://github.com/open-ep/linux-user-space-examples/blob/master/4.26/mono/spi/pixpaper-426-m-test-frdm-imx93.c) |
 
-> Want a real display driver (`/dev/dri/card*`) instead of a user-space demo? See the [DRM driver guide](linux-kernel-drm/DRM-FRDM-IMX93_PIXPAPAER-426-M.md).
+> Want a real display driver (`/dev/dri/card*`) instead of a user-space demo? See the [DRM driver guide](linux-kernel-drm/DRM-FRDM-IMX93_PIXPAPER-426-M.md).
 
 ## 1. Wiring
 
